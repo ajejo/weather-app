@@ -1,0 +1,105 @@
+.app-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100vw;
+  height: 100vh;
+  background: linear-gradient(135deg, #89f7fe, #66a6ff);
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+}
+
+h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+p {
+  font-size: 1.2rem;
+  opacity: 0.9;
+}
+
+.search-box {
+  margin-top: 20px;
+}
+
+input {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  outline: none;
+  font-size: 16px;
+}
+
+button {
+  margin-left: 10px;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 8px;
+  background-color: #004aad;
+  color: white;
+  cursor: pointer;
+  font-weight: bold;
+  transition: background-color 0.3s;
+}
+
+button:hover {
+  background-color: #00337a;
+}
+
+.weather-card {
+  margin-top: 30px;
+  background-color: rgba(255, 255, 255, 0.2);
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  color: white;
+  text-align: center;
+}
+
+.temp {
+  font-size: 3rem;
+  margin: 10px 0;
+}
+
+.error {
+  color: #ffdddd;
+  margin-top: 15px;
+  font-weight: bold;
+}
+
+.details p {
+  margin: 5px 0;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  justify-content: center;
+}
+
+@media screen 
+  and (max-width: 600px) {
+
+    h1 {
+      font-size: 2rem;
+    }
+
+    .temp {
+      font-size: 2.5rem;
+    }
+
+    input {
+      width: 80%;
+      margin-bottom: 1.5rem;
+    }
+
+    button{
+      width: 86%;
+      margin-left: 0%;
+    }
+
+    
+  }
+  
+  
